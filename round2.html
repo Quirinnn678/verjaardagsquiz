@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rock Werchter Quiz - Ronde 2</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="wrap">
+      <header class="top">
+        <div class="badge">Ronde 2</div>
+        <h1 aria-hidden="true"></h1>
+      </header>
+
+      <section class="card">
+        <p id="lyric" class="lyric">
+          Je houdt van een band die zingt over het haten van een bepaalde voornaam
+        </p>
+
+        <p id="songReveal" class="songReveal" aria-live="polite"></p>
+
+        <div class="answerRow">
+          <label class="srOnly" for="answer">Antwoord</label>
+          <input
+            id="answer"
+            type="text"
+            placeholder="Typ de bandnaam..."
+            autocomplete="off"
+            autocapitalize="none"
+            spellcheck="false"
+          />
+          <button id="checkBtn" class="primary">Check</button>
+        </div>
+
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+
+        <div class="actions">
+          <p id="waitText" class="waitText">
+            I will wait for you...to answer the question
+          </p>
+
+          <button id="hintBtn" class="secondary">Geef een hint</button>
+        </div>
+
+        <div id="hints" class="hints" hidden>
+          <div class="hint" id="hint2" hidden>
+            <h2>Rebus</h2>
+            <ol>
+              <li>Naam van een cafe in De Meern - de</li>
+              <li>Naomi - omi</li>
+            </ol>
+          </div>
+        </div>
+
+        <div id="afterCorrect" class="afterCorrect" hidden>
+          <p class="soft">Door naar ronde 3</p>
+          <button id="nextBtn" class="primary">Verder</button>
+        </div>
+      </section>
+
+      <footer class="foot"></footer>
+    </main>
+
+    <script src="round2.js"></script>
+  </body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rock Werchter Quiz - Ronde 3</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="wrap">
+      <header class="top">
+        <div class="badge">Ronde 3</div>
+        <h1 aria-hidden="true"></h1>
+      </header>
+
+      <section class="card">
+        <p id="lyric" class="lyric">
+          I will remember the words that you said over dat bandje die jouw jeugd deels gevormd heeft...
+        </p>
+
+        <p id="songReveal" class="songReveal" aria-live="polite"></p>
+
+        <div class="answerRow">
+          <label class="srOnly" for="answer">Antwoord</label>
+          <input
+            id="answer"
+            type="text"
+            placeholder="Typ de bandnaam..."
+            autocomplete="off"
+            autocapitalize="none"
+            spellcheck="false"
+          />
+          <button id="checkBtn" class="primary">Check</button>
+        </div>
+
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+
+        <div class="actions">
+          <p id="waitText" class="waitText">
+            I will wait for you...to answer the question
+          </p>
+
+          <button id="hintBtn" class="secondary">Geef een hint</button>
+        </div>
+
+        <div id="hints" class="hints" hidden>
+          <div class="hint" id="hint2" hidden>
+            <h2>REBUS</h2>
+            <ol>
+              <li>Vader van Puck, omgekeerd</li>
+              <li>Naomi − aomi</li>
+              <li>Een groet die een boomer als hip zou omschrijven</li>
+            </ol>
+          </div>
+
+          <div class="hint" id="hint3" hidden>
+            <h2>Laatste hint</h2>
+            <p>
+              If you still don’t know, then it’s not your fault but mine.
+              So hold me fast… and I’ll tell you.
+            </p>
+          </div>
+        </div>
+
+        <div id="afterCorrect" class="afterCorrect" hidden>
+          <p class="soft">Einde van de quiz</p>
+          <button id="nextBtn" class="primary">Klaar</button>
+        </div>
+      </section>
+
+      <footer class="foot"></footer>
+    </main>
+
+    <script src="round3.js"></script>
+  </body>
+</html>

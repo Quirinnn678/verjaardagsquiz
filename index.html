@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Naomi's Personal Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="wrap">
+      <header class="top">
+        <div class="badge">Ronde 1</div>
+        <h1 aria-hidden="true"></h1>
+      </header>
+
+      <section class="card">
+        <p id="lyric" class="lyric">
+          Deze band zou op Expeditie Robinson in ieder geval het vuur maken
+        </p>
+
+        <p id="songReveal" class="songReveal" aria-live="polite"></p>
+
+        <div class="answerRow">
+          <label class="srOnly" for="answer">Antwoord</label>
+          <input
+            id="answer"
+            type="text"
+            placeholder="Typ de bandnaam..."
+            autocomplete="off"
+            autocapitalize="none"
+            spellcheck="false"
+          />
+          <button id="checkBtn" class="primary">Check</button>
+        </div>
+
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+
+        <div class="actions">
+          <p id="waitText" class="waitText">
+            I will wait for you...to answer the question
+          </p>
+
+          <button id="hintBtn" class="secondary">Geef een hint</button>
+        </div>
+
+        <div id="hints" class="hints" hidden>
+          <div class="hint" id="hint2" hidden>
+            <h2>REBUS</h2>
+            <ol>
+              <li>Onze tandpasta - dent</li>
+              <li>Eerste deel van de naam van de artiest die zijn show in het Bostheater moest verplaatsen vanwege mentale problemen</li>
+            </ol>
+          </div>
+        </div>
+
+        <div id="afterCorrect" class="afterCorrect" hidden>
+          <p class="soft">TIJD OM ZE LIVE TE ZIENNN!</p>
+          <button id="nextBtn" class="primary">Door naar ronde 2</button>
+        </div>
+      </section>
+
+      <footer class="foot"></footer>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
